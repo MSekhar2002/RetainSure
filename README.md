@@ -12,7 +12,7 @@ This is a refactored version of a legacy user management API. The codebase has b
 ```bash
 # Clone/download this repository
 # Navigate to the assignment directory
-cd RetainSure
+cd RetainSure-Messy-Migration
 
 # Install dependencies
 pip install -r requirements.txt
